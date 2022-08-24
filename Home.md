@@ -3,11 +3,17 @@ In the course *Seguridad de Sistemas Informáticos* (SSI, Computer Systems Secur
 This is the repository of extra materials of the "**_Administración de Sistemas Operativos_**"
 graduate course (aka "R-11 Principe de Asturias") of the _Master on Web Engineering_ (https://ingenieriainformatica.uniovi.es/)
 
-![Príncipe de Asturias logo](https://github.com/jose-r-lopez/SSI_Infraestructure_Automation_Materials/blob/main/Imgs/Principe.png)
+<p align="center">
+  <img width="250px" src="https://github.com/jose-r-lopez/SSI_Infraestructure_Automation_Materials/blob/main/Imgs/Principe.png" />
+</p>
 
 These materials have been also used as a basis to develop the laboratories of the undergraduate course "**_Seguridad de Sistemas Informáticos_**" (aka "S-81 Isaac Peral") of the _Bachelor of Software Engineering_ (https://ingenieriainformatica.uniovi.es/)
 
-![Isaac Peral logo](https://github.com/jose-r-lopez/SSI_Infraestructure_Automation_Materials/blob/main/Imgs/s81-png.png)
+
+<p align="center">
+  <img width="250px" src="https://github.com/jose-r-lopez/SSI_Infraestructure_Automation_Materials/blob/main/Imgs/s81-png.png" />
+</p>
+
 
 **Please check the different wiki sections** to obtain more information about each topic.
 
