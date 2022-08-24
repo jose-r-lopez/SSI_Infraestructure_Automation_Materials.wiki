@@ -1,1 +1,1 @@
-**By José Manuel Redondo López**. _Computer Science School_ (https://ingenieriainformatica.uniovi.es/). Department of Computer Science (https://www.di.uniovi.es/). University of Oviedo (https://www.uniovi.es/).
+**By José Manuel Redondo López**. _Department of Computer Science_ (https://www.di.uniovi.es/). University of Oviedo (https://www.uniovi.es/).
