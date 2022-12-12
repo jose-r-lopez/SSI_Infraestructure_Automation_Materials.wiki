@@ -7,7 +7,7 @@ graduate course (aka "R-11 Principe de Asturias") of the _Master on Web Engineer
   <img width="250px" src="https://github.com/jose-r-lopez/SSI_Infraestructure_Automation_Materials/blob/main/Imgs/Principe.png" />
 </p>
 
-These materials have been also used as a basis to develop the laboratories of the undergraduate course "**_Seguridad de Sistemas Informáticos_**" (aka "S-81 Isaac Peral") of the _Bachelor of Software Engineering_ (https://ingenieriainformatica.uniovi.es/)
+These materials have been also used as a basis to develop the laboratories of the undergraduate course "**_Seguridad de Sistemas Informáticos_**" (aka "S-81 Isaac Peral") of the _Bachelor of Software Engineering_ (https://ingenieriainformatica.uniovi.es/). **The course is now available for free here!: https://ocw.uniovi.es/course/view.php?id=109**
 
 
 <p align="center">
